@@ -257,9 +257,9 @@ Use the playground to enter customer messages, simulate voice transcripts, provi
 
 ---
 ![alt text](LAYOUT.png)
-![alt text](<CORRECT 4.png>)
 ![alt text](CORRECT2.png)
 ![alt text](CORRECT1.png)
+![alt text](<CORRECT 4.png>)
 
 ## 🧪 Test Automation
 
