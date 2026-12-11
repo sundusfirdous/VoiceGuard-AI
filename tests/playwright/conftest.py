@@ -69,8 +69,8 @@ def local_servers():
             process = subprocess.Popen(
                 command,
                 cwd=str(REPOSITORY_ROOT),
-                stdout=subprocess.DEVNULL,
-                stderr=subprocess.STDOUT,
+                stdout=None,
+                stderr=None,
             )
             started_processes.append(process)
             _wait_for_server(port, process, name)
