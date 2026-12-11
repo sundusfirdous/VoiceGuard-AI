@@ -1,0 +1,18 @@
+
+[
+    {
+        "test_id": "VR001",
+        "user_input": "I want to book an appointment.",
+        "expected_response": "I'd be happy to help you book an appointment. Please share your details."
+    },
+    {
+        "test_id": "VR002",
+        "user_input": "I want to cancel my appointment.",
+        "expected_response": "I can help cancel your appointment. Please share your appointment ID."
+    },
+    {
+        "test_id": "VR003",
+        "user_input": "Are any appointment slots available?",
+        "expected_response": "I'll help you check the available appointment slots."
+    }
+]

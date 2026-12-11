@@ -1,0 +1,110 @@
+/* VOICEGUARD AI — NEON CYBERPUNK THEME */
+
+:root {
+    --vg-bg: #070914;
+    --vg-card: rgba(18, 22, 43, 0.88);
+    --vg-cyan: #00e5ff;
+    --vg-purple: #8b5cf6;
+    --vg-magenta: #ec4899;
+    --vg-green: #22c55e;
+    --vg-text: #f8fafc;
+    --vg-muted: #a5b4c8;
+}
+
+body, .gradio-container {
+    background:
+        radial-gradient(circle at 15% 15%, #17113a 0%, transparent 35%),
+        radial-gradient(circle at 85% 80%, #071d36 0%, transparent 35%),
+        var(--vg-bg) !important;
+    color: var(--vg-text) !important;
+    font-family: Inter, Arial, sans-serif !important;
+}
+
+.gradio-container {
+    max-width: 1450px !important;
+}
+
+h1 {
+    color: white !important;
+    text-shadow: 0 0 12px var(--vg-purple);
+}
+
+h2, h3 {
+    color: var(--vg-cyan) !important;
+}
+
+.gradio-container .block,
+.gradio-container .form,
+.gradio-container fieldset {
+    background: var(--vg-card) !important;
+    border: 1px solid rgba(0, 229, 255, 0.30) !important;
+    border-radius: 18px !important;
+    box-shadow:
+        0 0 12px rgba(0, 229, 255, 0.08),
+        inset 0 0 15px rgba(139, 92, 246, 0.06) !important;
+}
+
+.gradio-container label,
+.gradio-container span {
+    color: var(--vg-text) !important;
+}
+
+.gradio-container input,
+.gradio-container textarea,
+.gradio-container select {
+    background: #0c1022 !important;
+    color: white !important;
+    border: 1px solid rgba(139, 92, 246, 0.55) !important;
+    border-radius: 10px !important;
+}
+
+.gradio-container input:focus,
+.gradio-container textarea:focus {
+    border-color: var(--vg-cyan) !important;
+    box-shadow: 0 0 10px rgba(0, 229, 255, 0.35) !important;
+}
+
+.gradio-container button.primary {
+    background: linear-gradient(
+        100deg,
+        var(--vg-purple),
+        var(--vg-magenta),
+        #2563eb
+    ) !important;
+    border: 0 !important;
+    border-radius: 12px !important;
+    color: white !important;
+    font-weight: 700 !important;
+    box-shadow: 0 0 18px rgba(139, 92, 246, 0.4) !important;
+    transition: 0.25s ease !important;
+}
+
+.gradio-container button.primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(0, 229, 255, 0.45) !important;
+}
+
+.gradio-container button {
+    border-radius: 10px !important;
+}
+
+footer {
+    opacity: 0.65;
+}
+/* Remove unwanted right-side white space */
+html,
+body {
+    width: 100% !important;
+    min-height: 100% !important;
+    margin: 0 !important;
+    background-color: #070914 !important;
+}
+
+.gradio-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+    box-sizing: border-box !important;
+}

@@ -1,0 +1,27 @@
+
+[
+  {
+    "test_id": "VD001",
+    "scenario": "Customer requests an appointment booking",
+    "user_input": "I want to book an appointment for tomorrow at 10 AM.",
+    "expected_intent": "book_appointment",
+    "expected_action": "create_appointment",
+    "expected_status": "awaiting_customer_details"
+  },
+  {
+    "test_id": "VD002",
+    "scenario": "Customer asks for appointment availability",
+    "user_input": "Do you have any slots available tomorrow?",
+    "expected_intent": "check_availability",
+    "expected_action": "check_appointment_slots",
+    "expected_status": "availability_check_required"
+  },
+  {
+    "test_id": "VD003",
+    "scenario": "Customer asks an unrelated question",
+    "user_input": "What is the weather today?",
+    "expected_intent": "general_query",
+    "expected_action": "no_booking",
+    "expected_status": "general_response_required"
+  }
+]
