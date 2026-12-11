@@ -1,5 +1,7 @@
 # 🎙️ VoiceGuard AI – Voice Agent Quality Engineering Playground
 
+![Playwright UI Tests](https://github.com/sundusfirdous/VoiceGuard-AI/actions/workflows/voiceguard-ci.yml/badge.svg)
+
 An end-to-end Voice AI testing and evaluation project designed to validate voice-driven appointment booking workflows through functional testing, API testing, browser automation, and AI response evaluation.
 
 VoiceGuard AI simulates a customer interacting with an AI voice agent, extracts appointment details from the conversation, validates booking information, processes appointment requests, and generates confirmation emails.
